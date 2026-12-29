@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gupta Fruit Center | Freshness Delivered</title>
+  <meta name="description" content="Shop fresh fruits at Gupta Fruit Center, Mulund West. Free home delivery within 3–4 km.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    <span class="pulse-dot"></span>
+    FRESH FRUITS • FREE HOME DELIVERY WITHIN 3–4 KM
+  </div>
+
+  <header class="navbar">
+    <a href="#" class="brand">
+      <span class="brand-icon">🍃</span>
+      <span>GUPTA<span class="brand-green">FRUIT</span><small>CENTER</small></span>
+    </a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#fruits">Shop Fruits</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#cart" class="cart-link">
+      <span>🛒</span> Cart <span class="cart-count" id="cartCount">0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse-dot"></span> THE FRESHNESS EXPERIENCE</div>
+        <h1>Nature's Best.<br><span>Delivered Fresh.</span></h1>
+        <p>Discover fresh, delicious fruits for your everyday life. Handpicked goodness, delivered right to your doorstep.</p>
+
+        <div class="hero-actions">
+          <a href="#fruits" class="primary-btn">Explore Fruits <span>↗</span></a>
+          <a href="#about" class="secondary-btn">Discover Us</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>30+</strong><span>Fruit choices</span></div>
+          <div><strong>3–4 KM</strong><span>Delivery radius</span></div>
+          <div><strong>₹0</strong><span>Delivery charge</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="fruit-orb">🍉</div>
+        <div class="floating-fruit fruit-a">🍓</div>
+        <div class="floating-fruit fruit-b">🍊</div>
+        <div class="floating-fruit fruit-c">🍇</div>
+        <div class="floating-fruit fruit-d">🥝</div>
+        <div class="fresh-tag">✦ 100% FRESH VIBES</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>🌱</span><p><strong>Fresh Selection</strong><small>Fresh fruit choices</small></p></div>
+      <div><span>🚚</span><p><strong>Free Delivery</strong><small>Within 3–4 km</small></p></div>
+      <div><span>💚</span><p><strong>Easy Ordering</strong><small>Simple WhatsApp checkout</small></p></div>
+      <div><span>🍎</span><p><strong>Everyday Goodness</strong><small>Fruits for everyone</small></p></div>
+    </section>
+
+    <section class="shop-section" id="fruits">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">✦ FRESHNESS COLLECTION</div>
+          <h2>Explore the <span>Fruitverse.</span></h2>
+          <p>Pick your favourites. Add them to your basket. Enjoy the freshness.</p>
+        </div>
+        <div class="minimum-pill">MINIMUM ORDER <strong>₹299</strong></div>
+      </div>
+
+      <div class="shop-tools">
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search your favourite fruits...">
+        </div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All Fruits</button>
+          <button class="filter" data-category="Seasonal">Seasonal</button>
+          <button class="filter" data-category="Daily">Daily Fruits</button>
+          <button class="filter" data-category="Premium">Premium</button>
+        </div>
+      </div>
+
+      <div class="results-line">
+        <span id="resultCount">30 fruits available</span>
+        <span>FRESHNESS, ONE CLICK AWAY ✦</span>
+      </div>
+
+      <div class="fruit-grid" id="fruitGrid"></div>
+    </section>
+
+    <section class="cart-section" id="cart">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">✦ YOUR SELECTION</div>
+          <h2>Your <span>Basket.</span></h2>
+          <p>Review your fruits before placing your order.</p>
+        </div>
+        <div class="minimum-pill">MINIMUM <strong>₹299</strong></div>
+      </div>
+
+      <div class="cart-layout">
+        <div class="cart-items" id="cartItems">
+          <div class="empty-cart">
+            <span>🛒</span>
+            <h3>Your basket is waiting</h3>
+            <p>Add some fresh fruits to get started.</p>
+            <a href="#fruits" class="secondary-btn">Explore Fruits</a>
+          </div>
+        </div>
+
+        <div class="checkout-card">
+          <h3>Order Summary</h3>
+          <div class="summary-row"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+          <div class="summary-row"><span>Delivery</span><strong class="free">FREE</strong></div>
+          <div class="summary-divider"></div>
+          <div class="summary-row total"><span>Total</span><strong id="total">₹0</strong></div>
+
+          <div class="progress-area">
+            <div class="progress-text" id="progressText">Add ₹299 more to place your order.</div>
+            <div class="progress-track"><div id="progressBar"></div></div>
+          </div>
+
+          <form id="checkoutForm">
+            <label for="customerName">Your name</label>
+            <input id="customerName" type="text" placeholder="Enter your full name" required>
+
+            <label for="customerPhone">Phone number</label>
+            <input id="customerPhone" type="tel" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+
+            <label for="customerAddress">Delivery address</label>
+            <textarea id="customerAddress" placeholder="House number, street, area, landmark..." required></textarea>
+
+            <button class="checkout-btn" id="checkoutBtn" type="submit" disabled>
+              Order on WhatsApp <span>↗</span>
+            </button>
+          </form>
+
+          <p class="checkout-note">🔒 Your order will be sent to Gupta Fruit Center through WhatsApp. You can review it before sending.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-icon">🍃</div>
+      <div>
+        <div class="eyebrow">✦ YOUR LOCAL FRUIT DESTINATION</div>
+        <h2>Freshness starts <span>closer to home.</span></h2>
+        <p>Gupta Fruit Center brings fruit shopping closer to you. Choose your favourites online and place your order conveniently through WhatsApp.</p>
+        <p>Free home delivery is available within approximately 3–4 km of our stall, subject to address confirmation.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <div class="eyebrow">✦ COME SAY HELLO</div>
+        <h2>Let's stay <span>fresh.</span></h2>
+        <p>Have a question about availability, prices or delivery? Contact us directly.</p>
+      </div>
+      <div class="contact-details">
+        <p>📍 <strong>Location</strong><br>S.L. Road, opposite Saraswat Bank,<br>Mulund West, Mumbai – 400080</p>
+        <p>📞 <strong>Phone / WhatsApp</strong><br>8369381050</p>
+        <a class="primary-btn" href="https://wa.me/918369381050" target="_blank" rel="noopener">Chat with us ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="brand">
+      <span class="brand-icon">🍃</span>
+      <span>GUPTA<span class="brand-green">FRUIT</span><small>CENTER</small></span>
+    </a>
+    <p>Freshness delivered with care. © <span id="year"></span> Gupta Fruit Center.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
